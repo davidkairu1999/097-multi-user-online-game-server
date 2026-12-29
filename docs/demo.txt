@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "python": "3.12.2",
+  "platform": "macOS-26.7.4-arm64-arm-64bit",
+  "runtime_kind": "asyncio loopback WebSocket server and two distinct WebSocket clients",
+  "process_id": 58087,
+  "checks": {
+    "independent_connections": true,
+    "serialized_race": true,
+    "rejected_without_mutation": true,
+    "disconnect_pauses": true,
+    "reconnect_snapshot": true,
+    "both_observed_win": true,
+    "no_post_game_moves": true,
+    "both_observed_leave": true
+  },
+  "joined": {
+    "event": "state",
+    "room": "garden",
+    "revision": 2,
+    "status": "active",
+    "board": "................",
+    "winner": null,
+    "turn": "Amber",
+    "online": [
+      "Amber",
+      "Jade"
+    ]
+  },
+  "race": {
+    "accepted": {
+      "event": "state",
+      "room": "garden",
+      "revision": 3,
+      "status": "active",
+      "board": "A...............",
+      "winner": null,
+      "turn": "Jade",
+      "online": [
+        "Amber",
+        "Jade"
+      ]
+    },
+    "rejected": [
+      "stale"
+    ]
+  },
+  "rejections": [
+    "duplicate",
+    "conflict",
+    "stale",
+    "cross_room",
+    "invalid"
+  ],
+  "paused": {
+    "event": "state",
+    "room": "garden",
+    "revision": 4,
+    "status": "paused",
+    "board": "A...............",
+    "winner": null,
+    "turn": null,
+    "online": [
+      "Amber"
+    ]
+  },
+  "resumed": {
+    "event": "state",
+    "room": "garden",
+    "revision": 5,
+    "status": "active",
+    "board": "A...............",
+    "winner": null,
+    "turn": "Jade",
+    "online": [
+      "Amber",
+      "Jade"
+    ]
+  },
+  "turns": [
+    {
+      "cell": 3,
+      "revision": 6,
+      "board": "A..J............",
+      "observed_ms": 0.215
+    },
+    {
+      "cell": 1,
+      "revision": 7,
+      "board": "AA.J............",
+      "observed_ms": 0.219
+    },
+    {
+      "cell": 6,
+      "revision": 8,
+      "board": "AA.J..J.........",
+      "observed_ms": 0.226
+    },
+    {
+      "cell": 4,
+      "revision": 9,
+      "board": "AA.JA.J.........",
+      "observed_ms": 0.228
+    },
+    {
+      "cell": 9,
+      "revision": 10,
+      "board": "AA.JA.J..J......",
+      "observed_ms": 0.272
+    },
+    {
+      "cell": 5,
+      "revision": 11,
+      "board": "AA.JAAJ..J......",
+      "observed_ms": 0.226
+    }
+  ],
+  "final": {
+    "event": "state",
+    "room": "garden",
+    "revision": 11,
+    "status": "won",
+    "board": "AA.JAAJ..J......",
+    "winner": "Amber",
+    "turn": null,
+    "online": [
+      "Amber",
+      "Jade"
+    ]
+  },
+  "ended": {
+    "event": "ended",
+    "reason": "leave",
+    "revision": 12,
+    "room": "garden"
+  },
+  "connections": {
+    "accepted": 3,
+    "peak": 2
+  },
+  "cleanup": {
+    "listener_stopped": true,
+    "no_active_handlers": true,
+    "all_rooms_removed": true,
+    "clients_closed_and_discarded": true
+  },
+  "observed_seconds": 0.0261
+}
